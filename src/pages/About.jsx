@@ -5,7 +5,7 @@ export default function About() {
     return (
         <div className="bg-[#FDFBF8] text-[#49382E] min-h-screen">
 
-            {/* Title */}
+
             <section className="text-center py-16 px-5">
                 <h1 className="text-4xl font-serif mb-4">
                     About Us
@@ -17,7 +17,7 @@ export default function About() {
                 </p>
             </section>
 
-            {/* About Content */}
+
             <section className="max-w-5xl mx-auto px-6 pb-20 grid md:grid-cols-2 gap-10 items-center">
 
                 <div>
